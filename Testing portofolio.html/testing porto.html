@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nanda Adyatama | Penulis Novel</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    h1, h2, .font-serif { font-family: 'Playfair Display', serif; }
+    .fade-in { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+    .glass { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
+  </style>
+</head>
+<body class="bg-[#F9F7F5] text-gray-900 overflow-x-hidden">
+
+  <nav class="fixed w-full z-50 glass border-b border-gray-200">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <span class="text-xl font-bold tracking-tighter">NANDA ADYATAMA</span>
+      <div class="hidden md:flex gap-8 text-sm font-medium uppercase tracking-widest">
+        <a href="#about" class="hover:text-gray-500 transition">Tentang</a>
+        <a href="#books" class="hover:text-gray-500 transition">Karya</a>
+        <a href="#quotes" class="hover:text-gray-500 transition">Kutipan</a>
+        <a href="#contact" class="hover:text-gray-500 transition">Kontak</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="relative min-h-screen flex items-center justify-center bg-gray-900 text-white overflow-hidden">
+    <div class="absolute inset-0 opacity-40 bg-[url('https://images.unsplash.com/photo-1455390582262-044cdead277a?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center"></div>
+    <div class="relative z-10 text-center px-6 fade-in">
+      <h1 class="text-5xl md:text-8xl font-bold mb-6">Merawat Harapan lewat Kata.</h1>
+      <p class="text-lg md:text-2xl font-light mb-10 max-w-2xl mx-auto opacity-90 italic">"Penulis Novel Romance & Reflektif"</p>
+      <a href="#books" class="inline-block bg-white text-gray-900 px-10 py-4 rounded-full font-semibold shadow-xl hover:scale-105 transition-transform">Lihat Karya</a>
+    </div>
+  </section>
+
+  <section id="about" class="py-24 px-6 max-w-4xl mx-auto">
+    <div class="text-center fade-in">
+      <h2 class="text-4xl font-bold mb-8">Tentang Penulis</h2>
+      <p class="text-lg text-gray-600 leading-relaxed space-y-4">
+        Nanda Adyatama mencoba menyelami sisi emosional dari sebuah hubungan melalui tulisan-tulisan romance yang lebih reflektif. 
+        Dengan gaya tutur yang sederhana, ia menuangkan pemikiran tentang cara menghadapi kehilangan dan merawat harapan.
+        Bagi Nanda, setiap cerita adalah proses belajar untuk memahami bahwa luka dan bahagia adalah dua sisi dari koin yang sama.
+      </p>
+    </div>
+  </section>
+
+  <section id="books" class="py-24 bg-gray-100 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold text-center mb-16 fade-in">Daftar Karya</h2>
+      <div class="grid md:grid-cols-2 gap-12">
+        
+        <div onclick="openPopup('tuhan')" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all cursor-pointer group fade-in">
+          <div class="aspect-[3/4] overflow-hidden">
+            <img src="Tuhan Aku Titip Dia.jpg" alt="Tuhan Aku Titip Dia" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-8">
+            <h3 class="text-2xl font-bold mb-3">Tuhan Aku Titip Dia</h3>
+            <p class="text-gray-500 line-clamp-2">Kisah tentang kehilangan, pertemuan, dan belajar mencintai kembali setelah luka yang dalam.</p>
+          </div>
+        </div>
+
+        <div onclick="openPopup('esok')" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all cursor-pointer group fade-in">
+          <div class="aspect-[3/4] overflow-hidden">
+            <img src="Esok.jpg" alt="Esok" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-8">
+            <h3 class="text-2xl font-bold mb-3">Esok</h3>
+            <p class="text-gray-500 line-clamp-2">Tentang dua orang yang bertahan di tengah jarak, salah paham, dan realita yang tak sesuai rencana.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="quotes" class="py-24 px-6 bg-white border-y border-gray-100">
+    <div class="max-w-4xl mx-auto text-center italic text-2xl md:text-3xl font-serif text-gray-700 space-y-16">
+      <p class="fade-in">"Kadang cinta bukan tentang siapa yang datang lebih dulu, tapi siapa yang tetap tinggal ketika semuanya ingin pergi."</p>
+      <p class="fade-in">"Ada luka yang tidak perlu disembuhkan, cukup dipahami."</p>
+      <p class="fade-in text-gray-400">"Kita selalu punya alasan untuk bertahan."</p>
+    </div>
+  </section>
+
+  <section class="py-24 bg-gray-50 text-center">
+    <h2 class="text-3xl font-bold mb-10 fade-in">Miliki Koleksi Bukunya</h2>
+    <div class="flex flex-wrap justify-center gap-6 px-6 fade-in">
+      <a href="https://s.shopee.co.id/1BHshEhN68?share_channel_code=1" target="_blank" class="flex items-center gap-3 bg-[#EE4D2D] text-white px-8 py-4 rounded-2xl hover:brightness-110 transition shadow-lg">
+        <span>Shopee: Tuhan Aku Titip Dia</span>
+      </a>
+      <a href="https://s.shopee.co.id/3qIdsBfDhu?share_channel_code=1" target="_blank" class="flex items-center gap-3 bg-[#EE4D2D] text-white px-8 py-4 rounded-2xl hover:brightness-110 transition shadow-lg">
+        <span>Shopee: Esok</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="contact" class="py-24 px-6 text-center max-w-2xl mx-auto">
+    <h2 class="text-4xl font-bold mb-6 fade-in">Mari Terhubung</h2>
+    <p class="text-gray-500 mb-10 fade-in">Untuk kolaborasi atau sekadar menyapa, saya bisa dihubungi melalui:</p>
+    <div class="flex justify-center gap-4 mb-10 fade-in">
+      <a href="https://www.instagram.com/nanda_adyatama24/" class="w-12 h-12 flex items-center justify-center bg-gray-900 text-white rounded-full hover:bg-gray-700 transition">IG</a>
+      <a href="https://www.tiktok.com/@nanda_adyatama24" class="w-12 h-12 flex items-center justify-center bg-gray-900 text-white rounded-full hover:bg-gray-700 transition">TK</a>
+    </div>
+    <p class="font-bold text-xl fade-in underline decoration-gray-300">adyatamananda247@gmail.com</p>
+  </section>
+
+  <footer class="bg-gray-900 text-gray-500 text-center py-10 text-sm">
+    <p>© 2026 Nanda Adyatama. Crafted with Heart.</p>
+  </footer>
+
+  <div id="bookPopup" class="fixed inset-0 bg-black/80 hidden items-center justify-center z-[100] p-6 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-8 relative scale-95 transition-transform duration-300 shadow-2xl" id="popupContent">
+      <button onclick="closePopup()" class="absolute top-5 right-5 text-gray-400 hover:text-black text-3xl">&times;</button>
+      
+      <div class="grid md:grid-cols-2 gap-8 mt-4">
+        <img id="popupImg" src="" class="rounded-2xl w-full h-full object-cover" alt="Cover">
+        <div>
+          <h3 id="popupTitle" class="text-3xl font-bold mb-4"></h3>
+          <p id="popupDesc" class="text-gray-600 mb-6 leading-relaxed"></p>
+          <p id="popupQuote" class="text-sm italic text-gray-400 mb-8 border-l-4 border-gray-200 pl-4"></p>
+          <a id="popupLink" href="#" target="_blank" class="block w-full text-center bg-gray-900 text-white py-4 rounded-xl hover:bg-gray-700 transition">Beli Sekarang</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Data Buku
+    const bookData = {
+      tuhan: {
+        title: "Tuhan Aku Titip Dia",
+        desc: "Sebuah kisah tentang kehilangan, pertemuan, dan bagaimana seseorang belajar mencintai kembali setelah luka yang dalam.",
+        quote: "Kadang yang pergi bukan karena tidak cinta, tapi karena sudah terlalu lelah untuk bertahan sendiri.",
+        img: "Tuhan Aku Titip Dia.jpg",
+        link: "https://s.shopee.co.id/1BHshEhN68?share_channel_code=1"
+      },
+      esok: {
+        title: "Esok",
+        desc: "Cerita tentang dua orang yang bertahan di tengah jarak, salah paham, dan kenyataan bahwa tidak semua hal bisa berjalan sesuai rencana.",
+        quote: "Mereka tidak selalu baik-baik saja. Tapi anehnya, mereka juga tidak pernah benar-benar ingin pergi.",
+        img: "Esok.jpg",
+        link: "https://s.shopee.co.id/3qIdsBfDhu?share_channel_code=1"
+      }
+    };
+
+    function openPopup(key) {
+      const book = bookData[key];
+      document.getElementById('popupTitle').innerText = book.title;
+      document.getElementById('popupDesc').innerText = book.desc;
+      document.getElementById('popupQuote').innerText = `Preview: "${book.quote}"`;
+      document.getElementById('popupImg').src = book.img;
+      document.getElementById('popupLink').href = book.link;
+
+      const overlay = document.getElementById('bookPopup');
+      overlay.classList.remove('hidden');
+      overlay.classList.add('flex');
+      setTimeout(() => {
+        document.getElementById('popupContent').classList.add('scale-100');
+      }, 10);
+    }
+
+    function closePopup() {
+      const overlay = document.getElementById('bookPopup');
+      document.getElementById('popupContent').classList.remove('scale-100');
+      setTimeout(() => {
+        overlay.classList.add('hidden');
+        overlay.classList.remove('flex');
+      }, 200);
+    }
+
+    // Scroll Animation
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
